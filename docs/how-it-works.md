@@ -35,7 +35,7 @@ $$
 \text{miss}(c) = \lambda\,(\bar{s} - k_c)^2 + \sum_{i=1}^{12} \Big( \gamma\,(s_i - \bar{s}) - (z_{c,i} - \bar{z}_c) \Big)^2
 $$
 
-| | |
+| Symbol | Meaning |
 |---|---|
 | $s_i$, $\bar{s}$ | the 12 samples of the picture, and their mean |
 | $z_{c,i}$, $\bar{z}_c$ | the 12 zones of character $c$, and their mean |

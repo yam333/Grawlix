@@ -26,7 +26,7 @@ The phone on the left, the film it saved on the right. Every control keeps worki
 |---|---|
 | Characters | 15 sets, from plain ASCII to braille, kana and chess pieces, or type in your own characters or words |
 | Size | 16 to 480 characters per line |
-| Color | 12 inks, two colors of your own, or the real colors of the scene |
+| Color | 12 inks, one of them the real colors of the scene, or any two colors of your own |
 | Effects | Ripples where you tap, time slip, melt, paper jam and four more |
 | Lenses | Every one the phone offers, with zoom across them |
 | Your own files | Open a photo or video that's already on the phone and print that |
@@ -55,7 +55,7 @@ Three passes on the graphics chip for every frame, and a fourth for effects that
 
 ## Built with
 
-| | |
+| Tool | What for |
 |---|---|
 | Kotlin 2.3, Jetpack Compose | The app and its interface. Compose Foundation only, no Material, with icons drawn on a pixel grid |
 | OpenGL ES 3.0 | All the picture work, on a thread of its own |
@@ -63,7 +63,7 @@ Three passes on the graphics chip for every frame, and a fourth for effects that
 | MediaCodec, MediaMuxer | Recording, and printing films that were shot elsewhere |
 | Media3 ExoPlayer | Playing those films while you choose a look |
 | Python | Sounds, music and cutting the promo film |
-| Blender | The cat |
+| Blender | The cat and the other scenes |
 
 About 9,600 lines of Kotlin, a 4.7 MB install, Android 10 and up.
 
