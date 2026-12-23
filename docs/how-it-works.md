@@ -27,7 +27,7 @@ Dull scenes would only ever use the middle of a character set, so tones are stre
 
 ## Choosing a character
 
-When a set is loaded, each character is drawn once at a small size and measured: how much of its cell is inked, and how much ink falls in each of 12 zones, 3 across and 4 down. The zones reach a fifth into their neighbors, so a thin stroke on a border still counts.
+When a set is loaded, each character is drawn once at a small size and measured: how much of its cell is inked, and how much ink falls in each of 12 zones, 3 across and 4 down. The zones reach a fifth into their neighbors, so a thin stroke on a border still counts. Letters keep their place on the line instead of being centered one by one. That way a comma has its ink at the bottom, a quote has it at the top, and both can follow an edge.
 
 On screen, each cell of the picture has 12 samples in the same layout. The character with the lowest miss is used:
 

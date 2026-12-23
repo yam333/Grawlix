@@ -65,11 +65,11 @@ Three passes on the graphics chip for every frame, and a fourth for effects that
 | Python | Sounds, music and cutting the promo film |
 | Blender | The cat and the other scenes |
 
-About 9,600 lines of Kotlin, a 4.7 MB install, Android 10 and up.
+About 9,800 lines of Kotlin, a 4.7 MB install, Android 10 and up.
 
 ## Where it stands
 
-This is version 1.2. The source is private and the app isn't in a store yet, so there's nothing to download here for now.
+This is version 1.3. The source is private and the app isn't in a store yet, so there's nothing to download here for now.
 
 The cat, the coffee, the record and the sunset are 3D scenes played to the app in place of a camera. Everything typed on top of them is the app's own output, apart from the three pictures under the "How" headings, which were redrawn from the same font and formulas.
 
