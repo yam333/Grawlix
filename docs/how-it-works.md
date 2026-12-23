@@ -31,17 +31,17 @@ When a set is loaded, each character is drawn once at a small size and measured:
 
 On screen, each cell of the picture has 12 samples in the same layout. The character with the lowest miss is used:
 
-$$
+```math
 \text{miss}(c) = \lambda\,(\bar{s} - k_c)^2 + \sum_{i=1}^{12} \Big( \gamma\,(s_i - \bar{s}) - (z_{c,i} - \bar{z}_c) \Big)^2
-$$
+```
 
 | Symbol | Meaning |
 |---|---|
-| $s_i$, $\bar{s}$ | the 12 samples of the picture, and their mean |
-| $z_{c,i}$, $\bar{z}_c$ | the 12 zones of character $c$, and their mean |
-| $k_c$ | how much of its cell character $c$ covers |
-| $\lambda = 40$ | how much tone matters compared to shape |
-| $\gamma = 1.5$ | exaggerates detail in the picture, so soft edges still pull towards a matching character |
+| $`s_i`$, $`\bar{s}`$ | the 12 samples of the picture, and their mean |
+| $`z_{c,i}`$, $`\bar{z}_c`$ | the 12 zones of character $`c`$, and their mean |
+| $`k_c`$ | how much of its cell character $`c`$ covers |
+| $`\lambda = 40`$ | how much tone matters compared to shape |
+| $`\gamma = 1.5`$ | exaggerates detail in the picture, so soft edges still pull towards a matching character |
 
 The first part is about brightness, the second only about shape, because both means are taken out of it.
 
@@ -107,13 +107,13 @@ HDR films (HLG and PQ) are brought down to ordinary light while they're being sa
 
 ## Finding the lenses
 
-Android has no simple way to ask which lenses a phone has. Some phones present one camera that hides three. Others list each lens separately, and some do a bit of both. What they all report is a focal length $f$ and the size of the sensor, whose diagonal is $d$. That gives a full frame equivalent, which can be compared between lenses:
+Android has no simple way to ask which lenses a phone has. Some phones present one camera that hides three. Others list each lens separately, and some do a bit of both. What they all report is a focal length $`f`$ and the size of the sensor, whose diagonal is $`d`$. That gives a full frame equivalent, which can be compared between lenses:
 
-$$
+```math
 f_{35} = f \cdot \frac{43.27\ \text{mm}}{d}
 \qquad
 \text{factor} = \frac{f_{35}}{f_{35,\text{main}}}
-$$
+```
 
 The factor is what the button shows. Two that land within 12% of each other are treated as one lens. A lens that works out at 4.6× gets a 5× button, since phones tend to stay on the main lens until the number on the box, and pressing it should bring in the real one instead of a crop. If nothing sits near 2×, the middle of the main sensor fills in.
 
