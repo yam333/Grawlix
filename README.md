@@ -18,7 +18,7 @@ The buttons are printed in the same two inks as the picture, so the whole app ch
 
 The phone on the left, the film it saved on the right. Every control keeps working during a recording, and the changes end up in the film.
 
-[**Watch the 30 second film**](docs/media/promo.mp4) (sound on)
+There's also a [30 second film](https://github.com/yam333/Grawlix/raw/main/docs/media/promo.mp4) with sound (MP4, 4 MB).
 
 ## What it does
 
