@@ -8,6 +8,8 @@ A camera for Android that types what it sees.
 
 Point it at something and the viewfinder fills with characters, picked to follow the shapes in the picture. Take photos up to 48 MP, or film with sound in up to 4K if the phone can. Everything happens on the phone. The app doesn't even ask for internet access.
 
+Still in the works, and not on Google Play yet.
+
 ![The app in four looks: blueprint, newsprint, directory yellow and riso](docs/media/phones.webp)
 
 The buttons are printed in the same two inks as the picture, so the whole app changes with it. If a color would make them unreadable, they shift shade until they aren't.
